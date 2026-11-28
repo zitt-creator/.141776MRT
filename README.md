@@ -1,5 +1,22 @@
+#
+this project is closed with s u s e Karlia-ls 
+ ce  2.0..  . . it is designed for the gaming industry, especially new hardware(handheld devices).
+to get the full code ask someone, who can print it..  . .
+#
+Full k e r n e l s are not that easy to be copied /// shipped to the other side; and it has to be the gouvernment, that has to make sure the kernel get's to them via telefonica^ line. The gouvernment could not do their part to control/filter the further way, because of many things; so there will be no more updates from zitt's side of s u s e  Karlia..  . .
+Python got compiled together with the always pre-installed version on the local devices..  . .
+/.
+#
+Y o u can still compile your own version on your local device with the scripts in this section, but the lobby will answer anyway with new pre-installed calculations. Maybe even a few Hot-fixes for better performance and security for your local devices..  . ./.
+#
+##
+##
+#
+#####
+#
+#
 ::    ## s u s e. .//kernel/kernel/.start.
-anno{updated last} 0028.0010.026 -- 12:00 sulu. .{;    ;    ##
+anno{updated last} 0028.0011.026 -- 12:00 sulu. .{;    ;    ##
 ##
 ##
 # s u s e [loose hardware cache-recompile operating system]]..  . .
@@ -21,11 +38,6 @@ just execute factory reset on your device to delete suse and kernel data. .
 #
 #####
 #
-this project is closed with s u s e Karlia-ls ce  2.0..  . . it is designed for the gaming industry, especially new hardware(handheld devices).
-to get the full code ask someone, who can print it..  . .
-the gouvernment did not do their part to control/filter the further way; no more updates from zitt's side of s u s e  Karlia..  . .
-python got compiled together with the always pre-installed version on the local devices..  . .
-/.
 ##
 ##
 #

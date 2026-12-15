@@ -11,6 +11,13 @@ telnet localhost  telnet -glib  telnet -V localhost  telnet -U rom  telnet local
 ##
 #
 ##
+# descripe^
+This script shows how to install/activate s u s e on local hardware with telnet and how to activate glib.
+There are many different ways to do this and this one is one that connect the user name to the hardware. Change the script for your hardware and needs.
+Change KarliaCE to {yourname}; before execute code.
+#
+##
+##
 #
 #####
 #

@@ -1,0 +1,35 @@
+print
+::
+#
+##
+##
+#
+#####
+# s u s e  start. .c o d e{install/activate}
+##
+##
+# Z.ITT
+#####
+# c o d e
+telnet rom...
+#
+##
+##
+#
+#####
+#
+##
+##
+#
+#####
+# descripe^
+Start the firmware-(re)).compile-process..  . ./.
+With telnet alone there are many different solutions to start the process{kernel}.
+A few people will need fdisk and will start with it.
+last update::00015000120026sulu.
+#
+##
+##
+#
+print
+

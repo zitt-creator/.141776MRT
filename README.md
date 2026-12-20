@@ -3,8 +3,16 @@ this project is closed with s u s e Karlia-ls
  ce  2.0..  . . it is designed for the gaming industry, especially new hardware(handheld devices).
 to get the full code ask someone, who can print it..  . .
 #
-<img width="4608" height="3456" alt="1000625042" src="https://github.com/user-attachments/assets/f5a24777-f547-4dbd-8870-a1fa8359d2ad" />
+# <img width="4608" height="3456" alt="1000625042" src="https://github.com/user-attachments/assets/f5a24777-f547-4dbd-8870-a1fa8359d2ad" />
 #
+##
+##
+#
+#####
+#
+
+
+
 <img width="2282" height="1430" alt="1000625282" src="https://github.com/user-attachments/assets/424b86a8-f20a-4334-8b66-c3ae3e79fe6e" />
 
 # Einigkeit wird Recht erschaffen.
@@ -13,7 +21,7 @@ to get the full code ask someone, who can print it..  . .
 ##
 #
 #####
-#
+# n o t e
 Full k e r n e l s are not that easy to be copied /// shipped to the other side; and it has to be the gouvernment, that has to make sure the kernel get's to them via telefonica^ line. The gouvernment could not do their part to control/filter the further way, because of many things; so there will be no more updates from zitt's side of s u s e  Karlia..  . .
 Python got compiled together with the always pre-installed version on the local devices..  . .
 /.

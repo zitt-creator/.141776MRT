@@ -5,7 +5,9 @@ to get the full code ask someone, who can print it..  . .
 #
 <img width="4608" height="3456" alt="1000625042" src="https://github.com/user-attachments/assets/f5a24777-f547-4dbd-8870-a1fa8359d2ad" />
 #
+<img width="2282" height="1430" alt="1000625282" src="https://github.com/user-attachments/assets/424b86a8-f20a-4334-8b66-c3ae3e79fe6e" />
 
+# Einigkeit wird Recht erschaffen.
 #
 ##
 ##

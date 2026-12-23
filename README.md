@@ -428,7 +428,6 @@ print
 50€ Wette: wer es zuerst schafft eine Kupferantenne etwa 2cm über der materialoberfläche zum spiegeln zu bringen; ohne frequenz, erhält 50€ von zitt.
 ;;;;;
 #
-Erst seitdem Draht gefertigt werden kann, der lang genug für eine Spule ist, können die entsprechenden Schaltungen gefertigt werden, die es ermöglichen den Verbraucher sicher mit Leistung zu versorgen.
 Tip: es werden nicht zwingend hohe Wattleistungen benötigt.
 ::
 ;;;;;  ;  ;  ;;  .

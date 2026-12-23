@@ -12,8 +12,10 @@ to get the full code ask someone, who can print it..  . .
 #
 
 
+<img width="1212" height="1054" alt="zittsglyphtable" src="https://github.com/user-attachments/assets/ed983109-3fca-4a5d-9be4-c9a26cef36a3" />
 
-<img width="2282" height="1430" alt="1000625282" src="https://github.com/user-attachments/assets/424b86a8-f20a-4334-8b66-c3ae3e79fe6e" />
+
+
 
 # Einigkeit wird Recht erschaffen.
 #

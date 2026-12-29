@@ -32,7 +32,7 @@ to get the full code ask someone, who can print it..  . .
 #
 #
 ::    ## s u s e. .//kernel/kernel/.start.
-anno{updated last} 0019.0012.026 -- 12:00 sulu. .{;    ;    ##
+anno{updated last} 0029.0012.026 -- 12:00 sulu. .{;    ;    ##
 ##
 ##
 # s u s e [loose hardware cache-recompile operating system]]..  . .
